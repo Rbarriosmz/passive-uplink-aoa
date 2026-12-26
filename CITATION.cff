@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and the dataset."
+type: software
+title: "Passive uplink AoA of COTS 5G handsets from native SRS: processing code"
+authors:
+  - family-names: "Barrios-Muñoz"
+    given-names: "Ricardo Nicanor"
+  - family-names: "Akhtarshenas"
+    given-names: "Azim"
+  - family-names: "Gomez-Barquero"
+    given-names: "David"
+  - family-names: "López-Pérez"
+    given-names: "David"
+license: MIT
+repository-code: "https://github.com/USERNAME/passive-uplink-aoa"
+preferred-citation:
+  type: article
+  title: "Passive Uplink AoA of COTS 5G Handsets from Native SRS: From SDR Prototype to O-RAN RU"
+  authors:
+    - family-names: "Barrios-Muñoz"
+      given-names: "Ricardo N."
+    - family-names: "Akhtarshenas"
+      given-names: "Azim"
+    - family-names: "Gomez-Barquero"
+      given-names: "David"
+    - family-names: "López-Pérez"
+      given-names: "David"
+  journal: "IEEE Transactions on Wireless Communications (submitted)"
+  year: 2026
+references:
+  - type: dataset
+    title: "Uplink SRS channel datasets of COTS 5G handsets for angle-of-arrival estimation (Campaigns A and B)"
+    authors:
+      - family-names: "Barrios-Muñoz"
+        given-names: "Ricardo Nicanor"
+      - family-names: "Akhtarshenas"
+        given-names: "Azim"
+    doi: "10.5281/zenodo.25658727"
+    year: 2026
+  - type: article
+    title: "Passive AoA Estimation of COTS 5G NR Handsets from Uplink SRS: A Practical USRP-B210 Implementation"
+    authors:
+      - family-names: "Barrios-Muñoz"
+        given-names: "Ricardo N."
+      - family-names: "Akhtarshenas"
+        given-names: "Azim"
+      - family-names: "Gomez-Barquero"
+        given-names: "David"
+      - family-names: "López-Pérez"
+        given-names: "David"
+    year: 2026
+    url: "https://arxiv.org/abs/2608.00080"

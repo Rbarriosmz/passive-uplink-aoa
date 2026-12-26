@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+output.json
+figures/
+campaign_A/data/raw/
+*.xlsx
+.DS_Store

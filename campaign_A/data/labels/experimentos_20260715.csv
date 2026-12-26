@@ -1,0 +1,14 @@
+exp,ficheros_hora,posicion,altura_ue_m,n_ue,angulos,dist_especial,valido,notas
+e 10:40," distancia array mala -> descartadas"""
+Exp1,10:54:26,paralela,1.5,3,120/90/60,todos 2m,SI,3 UE base
+Exp2,10:55:57;11:00:23,paralela,1.5,2,120/90,2m,SI,"2 muestras, mismos ang/RNTI (4601/4602); B mayor n"
+Exp3,11:08:04,paralela,1.5,1,90,2m,SI,1 UE
+Exp4,11:14:23,paralela,1.5,4,120/110/90/60,110@2m,SI,
+Exp5,11:18:20,paralela,1.5,4,120/110/90/60,110@4m,SI,
+Exp6,11:23:11,paralela,1.5,4,120/110/90/60,110@27m,SI,
+Exp7,11:28:29,paralela,1.5,4,120/110/90/60,110@42m,SI,
+Exp8,11:34:33,paralela,1.5,4,120/110/90/60,110@? MALA,NO,descartar (sesion mala antes de Exp9)
+Exp9,11:37:26,paralela,1.5,4,120/110/90/60,110@61m,SI,arranco ~11:34
+Exp10,11:53:20,paralela,1.5,4,120/110*/90/60,110 MOVIL P1-P5: 105/94/98/83/81 @ 60/60/42/35.5/25m,SI,"1 solo fichero, n~16.8k ~10min; UE movil promediado -> trocear log por tiempo; RUTA UE PENDIENTE"
+Exp11,12:30:29,frente_a_frente,2.0,3,120/90/60,11.5m,SI,"base 3 UE, sin caminante (frente al vidrio del Nexus)"
+Exp12,12:36:57;12:44:42;12:49:28;12:55:24,frente_a_frente,2.0,4,120/90/60 + caminante,11.5m; caminante 105/70/30,SI,4o UE CAMINANDO 0-180 (solo se detecta bien 60-120; a 30 leyo 67); 12:36 aparece con 3 (caminante entrando) | CORR 2026-07-16: los dos 'esp=50' de 12:36:57 y 12:44:42 eran typo del GUI; UE2 (0x4610) estuvo siempre a 60. El caminante solo hizo 105/70/30.

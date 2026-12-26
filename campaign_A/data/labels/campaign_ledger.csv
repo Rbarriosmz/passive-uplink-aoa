@@ -1,0 +1,19 @@
+exp,ue,ue_model,environment,band,rnti,angle_deg,distance_m,ue_height_m,gnb_height_m,elevation_deg,used,fecha_local,measured,error,n_occ
+1,UE1,Samsung S23 (SM-S911B),Lab (setup 1),n40,0x4603,90.0,2.0,1.5,1.5,0.0,True,2026-07-11 15:41:22,90.5,0.5,4584
+1,UE1,Samsung S23 (SM-S911B),Lab (setup 1),n40,0x4603,120.0,2.0,1.5,1.5,0.0,False,2026-07-11 15:46:57,119.5,-0.5,6030
+1,UE1,Samsung S23 (SM-S911B),Lab (setup 1),n40,0x4603,105.0,2.0,1.5,1.5,0.0,False,2026-07-11 15:53:22,105.0,0.0,2534
+1,UE1,Samsung S23 (SM-S911B),Lab (setup 1),n40,0x4603,60.0,2.0,1.5,1.5,0.0,True,2026-07-11 16:01:31,58.5,-1.5,5030
+1,UE1,Samsung S23 (SM-S911B),Lab (setup 1),n40,0x4603,75.0,2.0,1.5,1.5,0.0,True,2026-07-11 16:06:34,74.5,-0.5,4685
+1,UE1,Samsung S23 (SM-S911B),Lab (setup 1),n40,0x4603,120.0,2.0,1.5,1.5,0.0,True,2026-07-11 16:10:58,122.5,2.5,4460
+1,UE1,Samsung S23 (SM-S911B),Lab (setup 1),n40,0x4603,105.0,2.0,1.5,1.5,0.0,True,2026-07-11 16:14:44,106.5,1.5,4987
+2,UE3,Samsung S25 Ultra (SM-S938B),IMMLAB common room (setup 2),n40,0x4605,130.0,2.0,1.0,1.5,14.0,True,2026-07-11 19:33:51,130.0,0.0,8181
+2,UE1,Samsung S23 (SM-S911B),IMMLAB common room (setup 2),n40,0x4602,90.0,2.0,1.5,1.5,0.0,True,2026-07-11 19:33:51,79.5,-10.5,8157
+2,UE2,Samsung S25 Ultra handy (SM-S938B),IMMLAB common room (setup 2),n40,0x4604,50.0,2.0,1.5,1.5,0.0,True,2026-07-11 19:33:51,47.5,-2.5,8167
+2,UE3,Samsung S25 Ultra (SM-S938B),IMMLAB common room (setup 2),n40,0x4605,130.0,2.0,1.0,1.5,14.0,True,2026-07-11 19:39:57,131.5,1.5,9108
+2,UE2,Samsung S25 Ultra handy (SM-S938B),IMMLAB common room (setup 2),n40,0x4604,50.0,2.0,1.5,1.5,0.0,True,2026-07-11 19:39:57,55.5,5.5,9128
+2,UE2,Samsung S25 Ultra handy (SM-S938B),IMMLAB common room (setup 2),n40,0x4604,50.0,2.0,1.5,1.5,0.0,True,2026-07-11 19:47:40,59.0,9.0,13159
+3,UE2,Samsung S25 Ultra handy (SM-S938B),IMMLAB common room (setup 2),n40,0x4604,90.0,2.0,1.5,1.5,0.0,True,2026-07-11 19:56:30,93.5,3.5,14391
+3,UE2,Samsung S25 Ultra handy (SM-S938B),IMMLAB common room (setup 2),n40,0x4604,120.0,2.0,1.5,1.5,0.0,True,2026-07-11 20:04:20,119.0,-1.0,14893
+4,UE2,Samsung S25 Ultra handy (SM-S938B),IMMLAB common room (setup 2),n40,0x4604,70.0,2,1.5,1.5,0.0,True,2026-07-11 20:15:46,78.0,8.0,12374
+4,UE2,Samsung S25 Ultra handy (SM-S938B),IMMLAB common room (setup 2),n40,0x4604,70.0,4,1.5,1.5,0.0,True,2026-07-11 20:24:12,69.5,-1.5,11343
+4,UE2,Samsung S25 Ultra handy (SM-S938B),IMMLAB common room (setup 2),n40,0x4604,70.0,6,1.5,1.5,0.0,True,2026-07-11 20:34:26,59.5,-12.5,9058

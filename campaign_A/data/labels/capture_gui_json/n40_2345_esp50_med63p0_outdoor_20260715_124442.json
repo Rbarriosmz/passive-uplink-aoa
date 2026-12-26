@@ -1,0 +1,21 @@
+{
+  "fecha": "2026-07-15 12:44:42",
+  "band": "n40",
+  "freq_hz": 2345000000.0,
+  "freq_mhz": 2345.0,
+  "environment": "outdoor",
+  "array_angle_deg": 60.0,
+  "expected_eje_deg": 60.0,
+  "measured_eje_deg": 63.0,
+  "error_deg": 3.0,
+  "sigma_deg": 7.03,
+  "snr_ratio": 25.5,
+  "n_ocasiones": 6974,
+  "phi_hw_deg": 14.5,
+  "d_m": 0.0639,
+  "rnti": "0x4610",
+  "metodo": "AoA_UE_SRS_viaA0_rotando_array",
+  "expected_eje_deg_original": 50.0,
+  "correccion": "typo del GUI: se tecleo 50; UE2 (0x4610) estuvo siempre a 60 (confirmado por el operador 2026-07-16)",
+  "correccion_ts": "2026-07-16 17:21:17"
+}

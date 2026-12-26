@@ -1,0 +1,18 @@
+{
+  "fecha": "2026-07-15 11:28:29",
+  "band": "n40",
+  "freq_hz": 2345000000.0,
+  "freq_mhz": 2345.0,
+  "environment": "outdoor",
+  "array_angle_deg": 90.0,
+  "expected_eje_deg": 90.0,
+  "measured_eje_deg": 94.0,
+  "error_deg": 4.0,
+  "sigma_deg": 0.23,
+  "snr_ratio": 4444.7,
+  "n_ocasiones": 5716,
+  "phi_hw_deg": 14.5,
+  "d_m": 0.0639,
+  "rnti": "0x4609",
+  "metodo": "AoA_UE_SRS_viaA0_rotando_array"
+}

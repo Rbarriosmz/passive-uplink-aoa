@@ -1,0 +1,5 @@
+marcado_ts,fichero,band,array_ang,med,motivo
+2026-07-15 10:42:38,n40_2345_esp60_med65p0_outdoor_20260715_101716.json,n40,60.0,65.0,antenas a distancia incorrecta (spacing != lambda/2); sesion 2026-07-15 hasta 10:40 -> AoA no fiable
+2026-07-15 10:42:38,n40_2345_esp70_med68p5_outdoor_20260715_102234.json,n40,70.0,68.5,antenas a distancia incorrecta (spacing != lambda/2); sesion 2026-07-15 hasta 10:40 -> AoA no fiable
+2026-07-15 10:42:38,n40_2345_esp90_med87p0_outdoor_20260715_103323.json,n40,90.0,87.0,antenas a distancia incorrecta (spacing != lambda/2); sesion 2026-07-15 hasta 10:40 -> AoA no fiable
+2026-07-15 10:42:38,n40_2345_esp90_med92p5_outdoor_20260715_101049.json,n40,90.0,92.5,antenas a distancia incorrecta (spacing != lambda/2); sesion 2026-07-15 hasta 10:40 -> AoA no fiable

@@ -1,0 +1,13 @@
+{
+ "_comment": "Constants of the four-port MUSIC of the paper. Do not edit: the expected values depend on them.",
+ "freq_hz": 3879990000.0,
+ "d_m": 0.135,
+ "K_deg": 628.9935219117488,
+ "sign": 1,
+ "tare02_deg": 56.821,
+ "tare13_deg": 129.789,
+ "tau_col_ns": 810.2,
+ "service_window_deg": 14.0,
+ "n_re": 120,
+ "re_spacing_mhz": 0.12
+}

@@ -1,0 +1,43 @@
+{
+ "_comment": "Values of the paper analysis (results/music_calibration.json of the authors). reproduce.py compares its own output with them.",
+ "n_setpoints": 47,
+ "rms_deg": 1.0547178393285128,
+ "bias_deg": 0.07668625136339315,
+ "subband": [
+  {
+   "re": 3,
+   "mhz": 0.36,
+   "rms_deg": 3.5613310279529444
+  },
+  {
+   "re": 6,
+   "mhz": 0.72,
+   "rms_deg": 3.3454521949254623
+  },
+  {
+   "re": 12,
+   "mhz": 1.44,
+   "rms_deg": 3.222897043197717
+  },
+  {
+   "re": 30,
+   "mhz": 3.6,
+   "rms_deg": 1.9153504035064253
+  },
+  {
+   "re": 60,
+   "mhz": 7.2,
+   "rms_deg": 1.151977228689656
+  },
+  {
+   "re": 90,
+   "mhz": 10.8,
+   "rms_deg": 1.1035585002978776
+  },
+  {
+   "re": 119,
+   "mhz": 14.28,
+   "rms_deg": 1.0558453948388526
+  }
+ ]
+}

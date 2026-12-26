@@ -1,0 +1,18 @@
+{
+  "fecha": "2026-07-11 21:27:13",
+  "band": "n40",
+  "freq_hz": 2345000000.0,
+  "freq_mhz": 2345.0,
+  "environment": "indoor",
+  "array_angle_deg": 60.0,
+  "expected_eje_deg": 60.0,
+  "measured_eje_deg": 57.0,
+  "error_deg": -3.0,
+  "sigma_deg": 0.31,
+  "snr_ratio": 341.4,
+  "n_ocasiones": 237,
+  "phi_hw_deg": 14.5,
+  "d_m": 0.0639,
+  "rnti": "0x4612",
+  "metodo": "AoA_UE_SRS_viaA0_rotando_array"
+}
